@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.haven.forwarder</string>
+
+    <!-- Replace /REPLACE/WITH/PATH/TO with the absolute path to the cloned repo -->
+    <key>ProgramArguments</key>
+    <array>
+        <string>/REPLACE/WITH/PATH/TO/discord-telegram/.venv/bin/python</string>
+        <string>/REPLACE/WITH/PATH/TO/discord-telegram/main.py</string>
+    </array>
+
+    <key>WorkingDirectory</key>
+    <string>/REPLACE/WITH/PATH/TO/discord-telegram</string>
+
+    <!-- Start on load/boot and restart automatically if it exits -->
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <true/>
+
+    <!-- Don't hammer Discord if it keeps crashing -->
+    <key>ThrottleInterval</key>
+    <integer>30</integer>
+
+    <key>StandardOutPath</key>
+    <string>/REPLACE/WITH/PATH/TO/discord-telegram/forwarder.log</string>
+    <key>StandardErrorPath</key>
+    <string>/REPLACE/WITH/PATH/TO/discord-telegram/forwarder.err</string>
+</dict>
+</plist>
